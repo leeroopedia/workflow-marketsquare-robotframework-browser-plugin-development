@@ -1,0 +1,13 @@
+# Core dependencies
+robotframework>=6.1.1,<9.0.0
+robotframework-browser>=19.0.0
+
+# Plugin development utilities
+pyyaml>=6.0.3
+
+# Testing
+pytest>=7.0.0
+robotframework-tidy>=4.0.0
+
+# Documentation
+robotframework-robocop>=6.10.0
